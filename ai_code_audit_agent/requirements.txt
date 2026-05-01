@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+openai
+tree_sitter
+semgrep
+python-dotenv

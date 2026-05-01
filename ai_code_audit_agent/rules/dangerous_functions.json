@@ -1,0 +1,21 @@
+{
+  "python": [
+    "eval",
+    "exec",
+    "os.system",
+    "subprocess.Popen",
+    "pickle.loads"
+  ],
+  "php": [
+    "eval",
+    "system",
+    "exec",
+    "passthru",
+    "unserialize"
+  ],
+  "java": [
+    "Runtime.getRuntime",
+    "ProcessBuilder",
+    "Class.forName"
+  ]
+}
